@@ -5,8 +5,8 @@ individual job ads, it answers the questions people actually ask before
 applying or negotiating: *What does this role typically pay? Is pay
 trending up? Who's hiring the most? Where are the openings?*
 
-**Live demo:** `<ADD LOAD BALANCER / DEPLOYED URL HERE>`
-**Demo video:** `<ADD VIDEO LINK HERE>`
+**Live demo:** `web-infrastructure-od0bs03ds-darcy4.vercel.app
+**Demo video:** `https://www.youtube.com/watch?v=jBBrRev7w4k
 
 This is a companion app to the **Job Search Explorer** (a separate
 project), which handles finding individual listings. This one handles
